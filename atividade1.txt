@@ -1,0 +1,25 @@
+1.	A linguagem PHP é uma linguagem de programação voltada para o desenvolvimento de paginas web dinâmicas criada em 1994 por Ramus Lerdorf.
+2.	Não! A linguagem PHP é voltada exclusivamente para serviço web uma vez que todo o processamento do script é executado por um servidor que gera uma resposta geralmente e HTML.
+3.	É necessário uma ide como o Virtual Studio Code para o gerenciamento do script, um servidor web que também pode ser executado localmente usando o Xampy e um banco de dados como o MySQL.
+4.	A estrutura de básica de um documento PHP segue é:
+<?php
+  // o script aqui dentro;
+?>
+Caso o documento seja inteiramente PHP então a tag de fechamento (?>) não é necessária.
+
+5.	Para declarar uma variável é necessário atribuir um nome a ela precedida por um cifrão. Ex: $nota, $valor.
+6.	A) if ( condição ) { // código } esle { // código };
+B) for ( inicialização; repetição; incremento) { // código a ser executado em cada repetição; }
+C) while (condição) { // código a ser executado caso a condição seja verdadeira; }
+7.	Function “função” (parâmetro) { // código que executa a função; return; //retorna o resultado da função. Depois chama-se a função.
+Ex: function soma (a + b) { $resultado = a + b; return $resultado; }  echo soma (5, 3); será exibido a soma dos valores.
+8.	No método GET as informações vêm através da URL o que as deixa expostas e podem ser editadas pelo usuário através da barra de pesquisa. Enquanto o método POST envia os dados encapsulado de forma oculta ao usuário tornando mais seguro.
+9.	Para escrever na tela usando PHP utiliza-se o comandos de saída como o echo que imprime uma ou mais variáveis no console e o o print que imprime uma string no console.
+Ex; <?php
+	Echo “olá mundo”;
+?>  Exibira a mensagem olá mundo na pagina web.
+
+10:
+<?php
+echo "Ola Mundo";
+?>
